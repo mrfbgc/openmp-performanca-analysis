@@ -1,4 +1,4 @@
-# Assignment 7 – Programming Techniques for Supercomputers
+# Description
 
 This project contains implementations and benchmarks related to high-performance computing (HPC) using OpenMP.
 The tasks focus on parallelization strategies, memory bandwidth analysis, and scalability experiments.
